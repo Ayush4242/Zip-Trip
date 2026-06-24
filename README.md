@@ -50,7 +50,7 @@ npm run dev:all
 
 Once started:
 - The **Frontend** will be running at: `http://localhost:5173/` (or the next available port, e.g. `http://localhost:5174/`)
-- The **Backend API** will be running at: `http://localhost:6000/`
+- The **Backend API** will be running at: `http://localhost:5005/`
 
 ---
 

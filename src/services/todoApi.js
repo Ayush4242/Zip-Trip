@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:6000/api/todos";
+const API = "http://localhost:5005/api/todos";
 
 export const getTodos = () => axios.get(API);
 
