@@ -9,7 +9,7 @@ function TodosPage() {
   const [filter, setFilter] = useState("all"); // 'all' | 'pending' | 'completed'
   const [search, setSearch] = useState("");
   
-  // Form State
+ 
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
 
@@ -69,7 +69,7 @@ function TodosPage() {
     }
   };
 
-  // Filtering & Searching logic
+  
   const filteredTodos = todos.filter((todo) => {
     const matchesFilter =
       filter === "all" ||
